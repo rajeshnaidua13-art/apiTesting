@@ -1,0 +1,32 @@
+{
+  "validUser1": {
+    "name": "Tenali Ramakrishna",
+    "gender": "male",
+    "email": "tenali.ramakrishna@15ce.com",
+    "status": "active"
+  },
+  "validUser2": {
+    "name": "Sara Smith",
+    "gender": "female",
+    "email": "sara.smith@15ce.com",
+    "status": "active"
+  },
+  "invalidUserMissingEmail": {
+    "name": "John Doe",
+    "gender": "male",
+    "status": "active"
+  },
+  "invalidUserInvalidGender": {
+    "name": "Jane Doe",
+    "gender": "invalid",
+    "email": "jane.doe@15ce.com",
+    "status": "active"
+  },
+  "invalidUserInvalidStatus": {
+    "name": "Bob Wilson",
+    "gender": "male",
+    "email": "bob.wilson@15ce.com",
+    "status": "pending"
+  }
+}
+
